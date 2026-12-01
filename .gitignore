@@ -1,0 +1,23 @@
+# Secrets: never commit real keys or tokens
+.env
+.env.*
+!.env.example
+
+# Runtime state and caches
+data/
+*.log
+__pycache__/
+*.py[cod]
+
+# Python packaging and test artifacts
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
